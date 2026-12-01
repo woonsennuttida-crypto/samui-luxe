@@ -1,0 +1,47 @@
+# =====================================================================
+# Samui Luxe — environment settings (SECRET: never commit or share this file)
+# server.js reads this file automatically on start.
+# =====================================================================
+
+# development = local testing | production = live site (enforces strong secrets + secure cookies)
+NODE_ENV=production
+
+# Port and address the server listens on
+PORT=3000
+HOST=0.0.0.0
+
+# ---- Database ----------------------------------------------------------
+# ON VERCEL: required. Vercel cannot keep a database file, so use Turso:
+#   Vercel dashboard → Storage → Create Database → Turso → connect to this project
+#   (it adds TURSO_DATABASE_URL and TURSO_AUTH_TOKEN for you).
+# Locally: leave both empty to use the SQLite file below instead.
+
+# Local SQLite file (used only when TURSO_DATABASE_URL is empty). Back it up!
+DB_PATH=./data/samui.db
+
+# Random secret used to sign login sessions (64 hex chars).
+# Changing it logs everyone out. Generate a new one with:
+#   node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+SESSION_SECRET=cbc87eabea2d74544b79d4c4afa8e6683a64ea43620badab04b40ca0e5088e67
+
+# How long logins last
+SESSION_DAYS=30
+ADMIN_SESSION_HOURS=12
+
+# Admin panel login (/admin). Password must be 12+ chars in production.
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=222222222222
+
+# Cookies only sent over HTTPS. Leave true on a live site with HTTPS.
+# Set to false only when testing over plain http://localhost.
+COOKIE_SECURE=true
+
+# Set to true when running behind Nginx / Caddy / Cloudflare / Render / Railway,
+# so the real visitor IP is used for rate limiting.
+TRUST_PROXY=true
+
+# Bonus points for writing a review
+REVIEW_POINTS=30
+
+# Extra origins allowed to call the API (comma separated). Usually leave empty.
+ALLOWED_ORIGINS=
