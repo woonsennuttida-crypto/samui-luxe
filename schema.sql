@@ -103,3 +103,11 @@ ON DUPLICATE KEY UPDATE
   category = VALUES(category),
   points = VALUES(points),
   sort_order = VALUES(sort_order);
+CREATE TABLE IF NOT EXISTS admins (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  username VARCHAR(100) NOT NULL,
+  password_hash VARCHAR(255) NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_admins_username (username)
+) ENGINE=InnoDB;
