@@ -1,0 +1,903 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samui Luxe — Koh Samui Travel &amp; Check-In Club</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#CFA459',
+        'gold-shimmer': '#EDC072',
+        'success': '#0B4F4A',
+        'light-primary': '#003733',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0B4F4A',
+        'light-on-primary-container': '#84BFB8',
+        'light-secondary': '#7A5814',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD080',
+        'light-on-secondary-container': '#795712',
+        'light-tertiary': '#5E1500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7E2A0F',
+        'light-on-tertiary-container': '#FF9A7C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF8',
+        'light-on-background': '#191C1C',
+        'light-surface': '#F8FAF8',
+        'light-surface-dim': '#D8DAD9',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F2',
+        'light-surface-container': '#EDEEED',
+        'light-surface-container-high': '#E7E8E7',
+        'light-surface-container-highest': '#E1E3E1',
+        'light-on-surface': '#191C1C',
+        'light-surface-variant': '#DBE4E2',
+        'light-on-surface-variant': '#3F4947',
+        'light-outline': '#707977',
+        'light-outline-variant': '#BFC8C6',
+        'light-inverse-surface': '#2E3130',
+        'light-inverse-on-surface': '#EFF1F0',
+        'light-inverse-primary': '#96D2CB',
+        'dark-primary': '#96D2CB',
+        'dark-on-primary': '#003733',
+        'dark-primary-container': '#0B4F4A',
+        'dark-on-primary-container': '#84BFB8',
+        'dark-secondary': '#EDC072',
+        'dark-on-secondary': '#422C00',
+        'dark-secondary-container': '#654600',
+        'dark-on-secondary-container': '#E1B568',
+        'dark-tertiary': '#FFB59F',
+        'dark-on-tertiary': '#5F1600',
+        'dark-tertiary-container': '#7E2A0F',
+        'dark-on-tertiary-container': '#FF9A7C',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111413',
+        'dark-on-background': '#E1E3E1',
+        'dark-surface': '#111413',
+        'dark-surface-dim': '#111413',
+        'dark-surface-bright': '#373A39',
+        'dark-surface-container-lowest': '#0C0F0E',
+        'dark-surface-container-low': '#191C1C',
+        'dark-surface-container': '#1D2020',
+        'dark-surface-container-high': '#272B2A',
+        'dark-surface-container-highest': '#323535',
+        'dark-on-surface': '#E1E3E1',
+        'dark-surface-variant': '#3F4947',
+        'dark-on-surface-variant': '#BFC8C6',
+        'dark-outline': '#899391',
+        'dark-outline-variant': '#3F4947',
+        'dark-inverse-surface': '#E1E3E1',
+        'dark-inverse-on-surface': '#2E3130',
+        'dark-inverse-primary': '#2C6862',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&amp;family=Raleway:wght@400;500;600;700&amp;family=Reddit+Mono:wght@500&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    body { font-family: 'Raleway', 'Noto Sans Thai', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+
+  <!-- LOGIN / REGISTER GATE (Clean empty state for every new visitor) -->
+  <div id="login-gate" class="min-h-[1024px] w-full relative flex items-center justify-center p-gutter-md md:p-gutter-lg overflow-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpKAewag4heBuxZgnFi0hv6kaRg6yklytjTRTu9ITsYxSuk_Y6M-QwoQV5ZTFT0iEyRoYgttqC6kPqSTXI3KB29awFhcPsrCediTvGsDFgjEXqWahq6YpQUbwNlcYxEsefOVVxazS1MFIPLV_C54eZ_NFz3vgggSeDK3AtabVZNSKZvKmlkeP28uyxk2xuL3mX3JtZejNnfw5xMz3YfrYVwIYA3Hez0hRv1lgg4E-Qu0yYk8Rt9_qh6Q" alt="Koh Samui luxury resort sunset" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-light-primary/80"></div>
+
+    <div class="relative z-10 w-full max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-center">
+      <!-- Left Editorial Intro -->
+      <div class="flex flex-col gap-gutter-md text-light-on-primary">
+        <div class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary-container border border-gold-shimmer/40">
+          <span class="material-symbols-outlined text-body-md text-gold-shimmer" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true" data-original-icon="palm_tree">circle</span>
+          <span class="font-label text-label-sm text-gold-shimmer tracking-wider" data-design-text-token="label-sm">KOH SAMUI • ISLAND PASSPORT</span>
+        </div>
+        <h1 class="font-display text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">Samui Luxe</h1>
+        <p class="font-body text-body-lg text-light-on-primary/90 text-pretty max-w-prose" data-design-text-token="body-lg" data-i18n="gateDesc">
+          สมัครสมาชิกฟรีเพื่อรับพาสปอร์ตเกาะสมุยของคุณ เริ่มต้นที่ 0 แต้ม แล้วออกเช็คอิน 20 สถานที่ดังเพื่อสะสมแต้ม ปลดล็อคฉายา และเขียนรีวิว
+        </p>
+      </div>
+
+      <!-- Right Auth Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-xl p-gutter-xl flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="auth-mode-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">สมัครสมาชิกใหม่</h2>
+            <p id="auth-mode-sub" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">กรอกชื่อ รหัสผ่าน และเบอร์โทรเพื่อสร้างบัญชีส่วนตัว</p>
+          </div>
+          <div class="inline-flex items-center rounded-full bg-light-surface-container-low p-gutter-xs border border-light-outline-variant/60 shrink-0">
+            <button type="button" onclick="setLang(&#39;th&#39;)" class="lang-th-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">ไทย</button>
+            <button type="button" onclick="setLang(&#39;en&#39;)" class="lang-en-btn px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm">EN</button>
+          </div>
+        </header>
+
+        <!-- Auth Mode Switcher -->
+        <div class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/60">
+          <button type="button" id="mode-register-btn" onclick="setAuthMode(&#39;register&#39;)" class="py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors">
+            <span data-i18n="tabRegister">สมัครใหม่</span>
+          </button>
+          <button type="button" id="mode-login-btn" onclick="setAuthMode(&#39;login&#39;)" class="py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm transition-colors">
+            <span data-i18n="tabLogin">เข้าสู่ระบบเดิม</span>
+          </button>
+        </div>
+
+        <form onsubmit="handleAuthSubmit(event)" class="flex flex-col gap-gutter-md" autocomplete="off">
+          <label id="gate-name-field" class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-i18n="labelName">ชื่อ-นามสกุล / Full Name</span>
+            <input id="gate-name" type="text" required placeholder="กรอกชื่อของคุณ..." data-i18n-placeholder="phName" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-accent/40 focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-i18n="labelPhone">เบอร์โทรศัพท์ / Phone Number</span>
+            <input id="gate-phone" type="tel" required placeholder="08X-XXX-XXXX" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-mono text-mono-md tabular-nums focus:border-light-primary focus:ring-2 focus:ring-accent/40 focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-i18n="labelPassword">รหัสผ่าน / Password</span>
+            <input id="gate-password" type="password" required placeholder="ตั้งรหัสผ่านของคุณ" data-i18n-placeholder="phPassword" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-accent/40 focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+
+          <p id="gate-error" role="alert" class="hidden font-body text-label-sm text-light-error bg-light-error-container/50 px-gutter-md py-gutter-sm rounded-md"></p>
+
+          <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary shadow-md hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change">
+            <span class="material-symbols-outlined text-title-lg text-gold-shimmer" aria-hidden="true">verified</span>
+            <span id="auth-submit-label" class="font-label text-label-lg" data-design-text-token="label-lg">สมัครและเริ่มสะสมแต้ม (0 PTS)</span>
+          </button>
+        </form>
+      </article>
+    </div>
+  </div>
+
+  <!-- MAIN DESKTOP WEBSITE SHELL -->
+  <div id="web-app" class="hidden min-h-[1024px] w-full bg-light-surface flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant/60">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm lg:gap-gutter-lg">
+        <div class="order-1 flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg text-gold-shimmer" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true" data-original-icon="palm_tree">circle</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display text-title-lg text-light-on-surface leading-tight" data-design-text-token="title-lg">Samui Luxe</span>
+            <span class="hidden sm:inline font-label text-label-sm text-light-secondary" data-design-text-token="label-sm" data-i18n="siteSub">เกาะสมุย • Island Guide</span>
+          </div>
+        </div>
+
+        <nav aria-label="Main navigation" class="order-3 lg:order-2 w-full lg:w-auto flex items-center gap-gutter-xs sm:gap-gutter-sm overflow-x-auto">
+          <button type="button" onclick="switchTab(&#39;explore&#39;, this)" class="nav-tab shrink-0 px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" data-i18n="navExplore">ที่เที่ยว &amp; เช็คอิน (20)</span>
+          </button>
+          <button type="button" onclick="switchTab(&#39;passport&#39;, this)" class="nav-tab shrink-0 px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" data-i18n="navPassport">พาสปอร์ต &amp; ฉายา</span>
+          </button>
+          <button type="button" onclick="switchTab(&#39;reviews&#39;, this)" class="nav-tab shrink-0 px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" data-i18n="navReviews">รีวิว &amp; ฟีดแบ็ค</span>
+          </button>
+        </nav>
+
+        <div class="order-2 lg:order-3 flex items-center gap-gutter-xs sm:gap-gutter-sm">
+          <div class="inline-flex items-center rounded-full bg-light-surface-container-low p-gutter-xs border border-light-outline-variant/60">
+            <button type="button" onclick="setLang(&#39;th&#39;)" class="lang-th-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">ไทย</button>
+            <button type="button" onclick="setLang(&#39;en&#39;)" class="lang-en-btn px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm">EN</button>
+          </div>
+
+          <button type="button" onclick="openProfileModal()" class="inline-flex items-center gap-gutter-xs sm:gap-gutter-sm px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">account_circle</span>
+            <div class="flex flex-col items-start">
+              <span id="header-user-name" class="font-label text-label-sm text-light-on-surface leading-tight">-</span>
+              <span id="header-user-pts" class="font-mono text-label-sm text-light-secondary tabular-nums leading-tight">0 PTS</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Toast Banner -->
+    <div id="web-toast" role="status" class="hidden fixed bottom-gutter-lg right-gutter-lg z-50 rounded-xl bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md flex items-center gap-gutter-sm shadow-xl border border-gold-shimmer/40">
+      <span class="material-symbols-outlined text-title-lg text-gold-shimmer" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">stars</span>
+      <span id="web-toast-msg" class="font-body text-body-md"></span>
+    </div>
+
+    <!-- Main Container -->
+    <main class="flex-1 w-full max-w-6xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-lg md:py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- TAB 1: EXPLORE & CHECK-IN (20 Koh Samui Attractions) -->
+      <section id="tab-explore" class="flex flex-col gap-gutter-xl">
+        <!-- Hero & Passport Summary -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <div class="lg:col-span-2 relative rounded-xl overflow-hidden shadow-md min-h-64 flex items-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpKAewag4heBuxZgnFi0hv6kaRg6yklytjTRTu9ITsYxSuk_Y6M-QwoQV5ZTFT0iEyRoYgttqC6kPqSTXI3KB29awFhcPsrCediTvGsDFgjEXqWahq6YpQUbwNlcYxEsefOVVxazS1MFIPLV_C54eZ_NFz3vgggSeDK3AtabVZNSKZvKmlkeP28uyxk2xuL3mX3JtZejNnfw5xMz3YfrYVwIYA3Hez0hRv1lgg4E-Qu0yYk8Rt9_qh6Q" alt="Koh Samui luxury resort sunset" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-light-primary via-light-primary/65 to-transparent"></div>
+            <div class="relative z-10 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-gold-shimmer uppercase tracking-widest" data-design-text-token="label-sm">SAMUI LUXE TRAVEL GUIDE</span>
+              <h1 class="font-display text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg" data-i18n="heroHeadline">สัมผัสมนต์เสน่ห์เกาะสมุย</h1>
+              <p class="font-body text-body-lg text-light-on-primary/90 max-w-prose" data-design-text-token="body-lg" data-i18n="heroSub">
+                เช็คอินแลนด์มาร์กสุดแกรม สะสมแต้มจาก 0 เพื่อปลดล็อคฉายา และดูแผนที่นำทางได้ครบในที่เดียว
+              </p>
+            </div>
+          </div>
+
+          <!-- Compact Live Passport Card -->
+          <article class="rounded-xl bg-light-primary text-light-on-primary p-gutter-lg shadow-lg border border-gold-shimmer/40 flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-gold-shimmer uppercase tracking-wider">ISLAND PASSPORT</span>
+              <h2 id="card-user-name" class="font-headline text-headline-md text-light-on-primary">-</h2>
+              <span id="card-user-title" class="font-label text-label-sm text-gold-shimmer">ยังไม่มีฉายา • New Explorer</span>
+              <span id="card-user-phone" class="font-mono text-label-sm text-light-on-primary/80 tabular-nums">-</span>
+            </div>
+            <div class="pt-gutter-md border-t border-light-on-primary/15 flex items-end justify-between">
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-light-on-primary/75" data-i18n="pointsLabel">แต้มสะสม</span>
+                <span id="card-user-pts" class="font-mono text-headline-lg text-gold-shimmer tabular-nums">0 PTS</span>
+              </div>
+              <span id="card-stamps-count" class="font-mono text-label-sm text-light-on-primary/90 tabular-nums">0 / 20 STAMPS</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <button type="button" onclick="filterSpots(&#39;all&#39;, this)" data-i18n="catAll" class="spot-filter px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">ทั้งหมด (20)</button>
+            <button type="button" onclick="filterSpots(&#39;temple&#39;, this)" data-i18n="catTemple" class="spot-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">วัด &amp; จุดชมวิว (6)</button>
+            <button type="button" onclick="filterSpots(&#39;nature&#39;, this)" data-i18n="catNature" class="spot-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">ชายหาด &amp; ธรรมชาติ (10)</button>
+            <button type="button" onclick="filterSpots(&#39;club&#39;, this)" data-i18n="catClub" class="spot-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">บีชคลับ &amp; คาเฟ่ (4)</button>
+          </div>
+          <span class="font-label text-label-sm text-light-secondary" data-i18n="mapHint">กดดูรายละเอียดเพื่อเปิดแผนที่นำทาง</span>
+        </div>
+
+        <!-- Responsive Attraction Grid (1 col mobile, 2 cols iPad, 3 cols desktop) -->
+        <div id="spots-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></div>
+      </section>
+
+      <!-- TAB 2: PASSPORT STAMPS & UNLOCKABLE TITLES -->
+      <section id="tab-passport" class="hidden flex flex-col gap-gutter-xl">
+        <!-- Stamps Grid -->
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-i18n="stampsHeading">ตราประทับสถานที่เกาะสมุย (20 จุด)</h2>
+            <span id="passport-stamps-badge" class="font-mono text-label-lg text-light-secondary tabular-nums">0 / 20 STAMPS</span>
+          </div>
+          <div id="stamps-grid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 gap-gutter-sm"></div>
+        </div>
+
+        <!-- Unlockable Titles -->
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-i18n="titlesHeading">ปลดล็อคฉายาบนเกาะสมุย</h2>
+            <span class="font-label text-label-sm text-light-secondary" data-i18n="titlesSub">สะสมแต้มเช็คอินและรีวิวเพื่อปลดล็อค</span>
+          </div>
+          <div id="titles-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: REVIEWS & FEEDBACK -->
+      <section id="tab-reviews" class="hidden flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-start">
+          <form onsubmit="postWebReview(event)" class="lg:col-span-1 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-i18n="reviewHeading">เขียนรีวิว &amp; ฟีดแบ็ค</h2>
+            <select id="web-review-spot" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-accent/40 focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"></select>
+            <select id="web-review-rating" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-accent/40 focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+              <option value="5">★★★★★ (5.0)</option>
+              <option value="4">★★★★☆ (4.0)</option>
+              <option value="3">★★★☆☆ (3.0)</option>
+            </select>
+            <textarea id="web-review-text" rows="3" required placeholder="แชร์ความประทับใจในเกาะสมุย..." data-i18n-placeholder="phReview" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-accent/40 focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"></textarea>
+            <button type="submit" data-i18n="reviewSubmitBtn" class="w-full py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">ส่งรีวิว (+30 PTS)</button>
+          </form>
+
+          <div id="web-reviews-list" class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-gutter-md"></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ATTRACTION DETAIL & MAP MODAL -->
+  <div id="spot-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true">
+    <div class="w-full max-w-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-xl overflow-hidden flex flex-col">
+      <div class="relative h-48">
+        <img id="modal-spot-img" src="https://lh3.googleusercontent.com/aida/ALJJyrC0bNoypI8QQMMaM1wlENKDC0DntEJ9PS2hUqzPLpI-FlC3q_G3j3ItGawDFtIjUDyzYqYS9l2nUkYFK-jV4GXqL_gLRmYizijICxzxOkUuzxKEXW6ng81uGofRePmudyTjeuLpo8Eun3DANkb8DQMu4IubTJ3FyzWk_O2yXv3E05I3Kr___NmEeZ_r_aePYyboR-JKAKLE6PUce62jCf8t4mj_xcVAqXXMTOur4OrXgKJz8LYbuphlm0E" alt="Koh Samui attraction map" class="w-full h-full object-cover">
+        <button type="button" onclick="closeSpotDetail()" aria-label="Close detail" class="absolute top-gutter-sm right-gutter-sm w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center shadow-md">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 id="modal-spot-title" class="font-headline text-headline-md text-light-on-surface"></h3>
+          <p id="modal-spot-intro" class="font-body text-body-md text-light-on-surface-variant"></p>
+        </div>
+        <div class="rounded-lg bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-secondary" data-i18n="modalCoordsLabel">ระยะทาง &amp; พิกัด</span>
+            <span id="modal-spot-coords" class="font-mono text-label-sm text-light-on-surface tabular-nums"></span>
+          </div>
+          <a id="modal-spot-map" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-body-lg text-gold-shimmer" aria-hidden="true">directions</span>
+            <span data-i18n="modalNavBtn">นำทาง</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDIT PROFILE MODAL (Name, Password, Phone editable anytime + Sign Out) -->
+  <div id="profile-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true">
+    <div class="w-full max-w-md rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-xl p-gutter-lg flex flex-col gap-gutter-md">
+      <header class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-i18n="profileModalTitle">แก้ไขข้อมูลสมาชิก</h2>
+        <button type="button" onclick="closeProfileModal()" aria-label="Close modal" class="w-9 h-9 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <form onsubmit="saveWebProfile(event)" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface" data-i18n="labelName">ชื่อ-นามสกุล / Full Name</span>
+          <input id="edit-web-name" type="text" required class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-accent/40 focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface" data-i18n="labelPassword">รหัสผ่าน / Password</span>
+          <input id="edit-web-pw" type="password" required class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-accent/40 focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface" data-i18n="labelPhone">เบอร์โทรศัพท์ / Phone Number</span>
+          <input id="edit-web-phone" type="tel" required class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-mono text-mono-md tabular-nums focus:border-light-primary focus:ring-2 focus:ring-accent/40 focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </label>
+        <button type="submit" data-i18n="profileSaveBtn" class="w-full py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">บันทึกการเปลี่ยนแปลง</button>
+      </form>
+      <button type="button" onclick="signOutUser()" data-i18n="profileSignOutBtn" class="w-full py-gutter-sm rounded-full border border-light-outline-variant text-light-error font-label text-label-lg hover:bg-light-error-container/40">
+        ออกจากระบบ / สลับบัญชี
+      </button>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="fb5b41226184c7c5===../../images/samui_wat_plai_laem.jpg|||99439dbd8630c3e8===../../images/samui_coco_tams.jpg|||8be539bbdf9a88cb===../../images/samui_overlap_stone.jpg|||35a4d4ff58e987d7===../../images/samui_hin_ta_hin_yai.jpg|||fce80cee20050927===../../images/samui_chaweng_beach.jpg|||773e8283914a06fb===../../images/samui_na_muang.jpg|||f779dde6f5f47083===../../images/samui_big_buddha.jpg|||31798f8d2a88c545===../../images/samui_silver_beach.jpg|||67a35e72efa3cf55===../../images/samui_jungle_club.jpg|||b181e2ab99d0bf72===../../images/samui_fishermans_village.jpg|||4e50a6ba01cdc765===../../images/samui_lamai_beach.jpg|||08668d73b606050e===../../images/samui_secret_garden.jpg|||d15ad82c25357c95===../../images/samui_wat_khunaram.jpg|||8d561221eecec4d6===../../images/samui_lad_koh.jpg|||bdeba915593fdcb7===../../images/samui_bophut_beach.jpg|||7a03f4e1d800ef83===../../images/samui_maenam_beach.jpg|||96cafebaca86aaaf===../../images/samui_lipa_noi.jpg|||14dc2a27ebc4ba42===../../images/samui_seen_beach_club.jpg|||2342da5d023e8f57===../../images/samui_koh_madsum.jpg|||bfaa4d0bd8812bba===../../images/samui_ang_thong.jpg">
+    const spotsCatalog = [
+      { id: 'wat_plai_laem', name: 'วัดปลายแหลม • Wat Plai Laem', nameEn: 'Wat Plai Laem Temple', short: 'วัดปลายแหลม', shortEn: 'Wat Plai Laem', cat: 'temple', pts: 150, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCchy84RmGkwmVuBp32f48eTSYYD-WRjDSb8TllTmPnTny11814syReSQKlFpejyZZnJkDmtHg5IBg4HdW9oQwmIYgHFyD8yGVjVtmXIUFRf3AUaVrOpZnNzIKgV36lJcwfm93bLKio-c_SzlkvjqYz7zvVDvipoX5LtYlVWhBAp-UL1zvt9j5lUFXjbxeUXGiYTfvYnM3_Dz6JMZyCohNXq6KdiYcEtAKByZ3X6xWj_0dm97zXbevfpoYZtMA', icon: 'temple_buddhist', desc: 'สถาปัตยกรรมไทย-จีนกลางสระน้ำมรกต แลนด์มาร์กศักดิ์สิทธิ์คู่เกาะสมุย', descEn: 'Ornate Thai-Chinese temple complex rising above an emerald lake in northern Samui.', intro: 'วัดสวยริมทะเลสาบมรกตทางตอนเหนือของเกาะสมุย โดดเด่นด้วยองค์เจ้าแม่กวนอิม 18 กร เวลาแนะนำ: 07:30 – 10:00 น.', introEn: 'Famous lakeside temple featuring the 18-arm Guanyin statue and tranquil fish-filled waters. Best time: 07:30 – 10:00.', coords: '4.2 km • 9.5715° N, 100.0665° E', mapUrl: 'https://maps.google.com/?q=Wat+Plai+Laem+Koh+Samui' },
+      { id: 'coco_tams', name: "Coco Tam's • บ่อผุด", nameEn: "Coco Tam's • Bophut", short: "Coco Tam's", shortEn: "Coco Tam's", cat: 'club', pts: 120, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCO-Sy0yb6cIRti0ZLolIrNZQvAj8sArpfR8hffe6WV9rd5iPkckrEd1kmeSmudcV4kdqqOV6unkLA8HaqHuRom_j_QTNyCrJwIq5JoRQaptknnJ-wzsVR4ii3iXOc4VOX4CRQ5Tr4EuufvxoS1N4hHe2mwDtK_yHnNQ6DSgGc4h7jj2wyw4i6p9G5ZOnZgavi3At5tF3pk_KF8JwrfR2ApJwOhA7hA1FikYBXWgz_ppj-VkUHFImEfdQ', icon: 'beach_access', desc: "บีชคลับสุดแกรมริมหาด Fisherman's Village ชมโชว์ควงไฟยามค่ำคืน", descEn: "Glamorous beachfront lounge at Fisherman's Village famous for sunset beanbags and fire shows.", intro: "บีชคลับริมหาด Fisherman's Village ขึ้นชื่อเรื่องบีนแบ็กบนทรายขาวและโชว์ควงไฟ เวลาแนะนำ: 17:00 – 21:00 น.", introEn: "Iconic beach bar with swings, craft cocktails, and nightly fire dancing on Bophut sand. Best time: 17:00 – 21:00.", coords: '2.8 km • 9.5608° N, 100.0312° E', mapUrl: 'https://maps.google.com/?q=Coco+Tams+Koh+Samui' },
+      { id: 'overlap_stone', name: 'Overlap Stone • ละไม', nameEn: 'Overlap Stone • Lamai', short: 'Overlap Stone', shortEn: 'Overlap Stone', cat: 'temple', pts: 100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCKwJFvQUObHvjrbccGaVtc-MHNXf1F2Ufpzb1D760eDkEAl3nLFvFrwEv_8f8h6iquWTPNrKK3GM0kqd7MZtOQPcZ_t7Gyp_N6vEa48l7lWGqGLWGMQOlBIgGG_V0rLrhZY8wDHnt_CgZ6iwI8qfV65ZIpy8u72lEWNTLw2LW_jRdQteQau1AwrZM-72LgDg5V2X4gDDpjcJh_yisZE-XSr2wuVn8v-9gnd_1mxgFdN5Skcy4BZYJThN76mNM', icon: 'landscape', desc: 'จุดชมวิวพาโนรามาเหนือทิวต้นมะพร้าวและอ่าวละไม ยามเช้าสวยสะกดตา', descEn: 'Dramatic perched boulder offering panoramic views over coconut palms and Lamai Bay.', intro: 'จุดชมวิวบนก้อนหินแกรนิตขนาดใหญ่เหนืออ่าวละไม 180 องศา เวลาแนะนำ: 08:00 – 11:00 น.', introEn: '180-degree cliffside viewpoint reached via a scenic jungle walkway above Lamai. Best time: 08:00 – 11:00.', coords: '9.5 km • 9.4552° N, 100.0341° E', mapUrl: 'https://maps.google.com/?q=Overlap+Stone+Koh+Samui' },
+      { id: 'hin_ta_hin_yai', name: 'หินตาหินยาย • ละไม', nameEn: 'Hin Ta & Hin Yai Rocks', short: 'หินตาหินยาย', shortEn: 'Hin Ta Hin Yai', cat: 'nature', pts: 100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCZsCnrIE0Npa3hVTyXW6QGfak-a83M57nSe-nsPUJiEgm8hmID1FGSEJ7HBmy-tdAheIYUj_ptFEEixVIZJ__BkQ7ITgFSX6w9CdPFvyZMTdlDq5xVwju2Xz-VNkVq8RyTRtYP6MnsyJxHR1O_uYAJOV14TXrV6te02IuSuQhAvBXO40QsimPhBOOy3XlfHy92PyMn3W0U4ijd4DE6rlRKhEGcVnwxj2zibY5XnTB_NvPJsn-hQvAhVac7Jkbb', icon: 'waves', desc: 'โขดหินแกรนิตธรรมชาติริมทะเลอ่าวละไม เอกลักษณ์แห่งเกาะสมุย', descEn: 'Iconic coastal granite formations along the southern edge of Lamai Beach.', intro: 'โขดหินรูปทรงแปลกตาริมชายฝั่งละไม พร้อมร้านกาละแมของฝากขึ้นชื่อ เวลาแนะนำ: 16:00 – 18:00 น.', introEn: 'Natural sculpted seaside rocks paired with famous local coconut caramel stalls. Best time: 16:00 – 18:00.', coords: '11.2 km • 9.4488° N, 100.0439° E', mapUrl: 'https://maps.google.com/?q=Hin+Ta+Hin+Yai+Koh+Samui' },
+      { id: 'chaweng_beach', name: 'หาดเฉวง • Chaweng Beach', nameEn: 'Chaweng Beach', short: 'หาดเฉวง', shortEn: 'Chaweng', cat: 'nature', pts: 120, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAMh-vEmEqLKsDs3yKXbgl1Mk83CiQ8z6nqOMzdynv2Gj31wjgdKWTkpwwv56KEeAcQudYBMV20IuAPkrcpU0giWD0iCPq6WBggIZInveVLPAYFIJjRkJlJoJs0hGXtsF-2ngS-EpAk9zYdEBshr4QlFSscDw01KUAVfVwviGbdX-Zt33CA2g8NFObVO-DyToDOnbRxevc-JjDvXd1TBrmHtvvFR85XUpFKSUDOTWqD5jIlRSo3QtA5t5MSOhs', icon: 'beach_access', desc: 'หาดทรายขาวละเอียดยาวที่สุดบนเกาะสมุย น้ำใสสีฟ้าครามตลอดแนว', descEn: 'Samui’s longest powdery white-sand beach with vibrant turquoise waters.', intro: 'ชายหาดยอดนิยมที่คึกคักที่สุดบนเกาะสมุย เหมาะกับการเล่นน้ำและเดินเล่นยามเย็น เวลาแนะนำ: 15:30 – 18:30 น.', introEn: 'Lively 7 km coastline ideal for swimming, paddleboarding, and sunset strolls. Best time: 15:30 – 18:30.', coords: '5.6 km • 9.5284° N, 100.0628° E', mapUrl: 'https://maps.google.com/?q=Chaweng+Beach+Koh+Samui' },
+      { id: 'na_muang', name: 'น้ำตกหน้าเมือง • Na Muang', nameEn: 'Na Muang Waterfall', short: 'น้ำตกหน้าเมือง', shortEn: 'Na Muang', cat: 'nature', pts: 150, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAJTRnJgtUXViFkrmjBchPdYQ3B5LN9Yp9pqEwpYxUL_eLEzC99Qs53EmlGJvGYYq3hskARzXf1c6-cinC09Ak7asR3iAyyLG2EgmiL2-vtYSj13ccn6x-sK7Y3CKFYFP1igge212Cob47CWhicI9n2CH7FWm42h2w02GsCltYJnh69HjrtoFeHJOVQSe680HKSJNW0hkkYmR_Etg6i-1h7iBlSfGxBY3PWR4Do0iPtn_T4kVJhPU-J', icon: 'water', desc: 'น้ำตกหินสีม่วงกลางป่าดิบชื้นร่มรื่น เย็นสบายตลอดทั้งปี', descEn: 'Lush jungle waterfall cascading down striking purple-hued rocks into a cool pool.', intro: 'น้ำตกธรรมชาติขนาดใหญ่ใจกลางเกาะสมุย ล้อมรอบด้วยป่าเขียวขจี เวลาแนะนำ: 09:00 – 14:00 น.', introEn: 'Refreshing tropical cascade surrounded by shaded rainforest trails. Best time: 09:00 – 14:00.', coords: '16.4 km • 9.4682° N, 99.9825° E', mapUrl: 'https://maps.google.com/?q=Na+Muang+Waterfall+Koh+Samui' },
+      { id: 'big_buddha', name: 'วัดพระใหญ่ • Big Buddha', nameEn: 'Big Buddha Temple', short: 'วัดพระใหญ่', shortEn: 'Big Buddha', cat: 'temple', pts: 130, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAbx33wIeBXCeEzXdG7ZHsAZrQ_sp1U_Keewq__tcZcJfmGzGO0_md3ihNJDmRz44pTMnpovfebQxS3QWoTKDAzwIYdW0b37n7sYjHCHz0Dpe_GHz0F4J7Qv3ce2Tj8k8sGDFnXfmLyNdN4Ne_9QqcionZ3t5nOSQvMpIdnC-aKg1ONIUAc39lJeigTQ3a4byVEoJJICY3rUkBB-TjDlAzuCTo6Ug7362HV8gTg0vdww37nwmyO2bpWgK0', icon: 'temple_buddhist', desc: 'พระพุทธรูปสีทององค์ใหญ่ริมทะเล สัญลักษณ์สำคัญของเกาะสมุย', descEn: 'Towering 12-meter golden Buddha statue overlooking the Gulf of Thailand.', intro: 'วัดพระใหญ่เกาะฟาน มองเห็นวิวทะเลอ่าวไทยแบบพาโนรามา เวลาแนะนำ: 16:30 – 18:30 น.', introEn: 'Sacred island landmark on Koh Fan with panoramic sea views at sunset. Best time: 16:30 – 18:30.', coords: '4.8 km • 9.5707° N, 100.0604° E', mapUrl: 'https://maps.google.com/?q=Big+Buddha+Temple+Koh+Samui' },
+      { id: 'silver_beach', name: 'Silver Beach • Crystal Bay', nameEn: 'Silver Beach • Crystal Bay', short: 'Silver Beach', shortEn: 'Silver Beach', cat: 'nature', pts: 110, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCDRd73gO1jX0DQSzb9XEkHjvhuIiuiLA6W4jdPB3XRNCC_jqqA67IK9hNbBD_8yZ5igWjOlUtUy-mIm9Ufhe8h2Go0TTZJVSclBZjeHhwX8R3rC6wHY8oWW802Lfd9L6ZEHTMGZFtHivyw7KqIz2sPOR3mfmPbyjhDpLNxAP8CRxfTKIWpVm0mtWdK55GJExf7UxSt0zhcKrLogYsw4YOlO87ckCT6PI--gY_br3WjpXaBedgjlfj3yxc_', icon: 'surfing', desc: 'อ่าวลับน้ำใสสีมรกต หาดทรายเงียบสงบเหมาะกับการดำน้ำตื้น', descEn: 'Secluded crescent bay with crystal-clear water ideal for snorkeling.', intro: 'หาดทรายโค้งสวยระหว่างเฉวงและละไม น้ำสงบใสเหมือนคริสตัล เวลาแนะนำ: 10:00 – 15:00 น.', introEn: 'Peaceful hidden cove tucked between Chaweng and Lamai with granite boulders. Best time: 10:00 – 15:00.', coords: '8.3 km • 9.4765° N, 100.0674° E', mapUrl: 'https://maps.google.com/?q=Silver+Beach+Koh+Samui' },
+      { id: 'jungle_club', name: 'The Jungle Club • เฉวงน้อย', nameEn: 'The Jungle Club • Chaweng Noi', short: 'The Jungle Club', shortEn: 'Jungle Club', cat: 'club', pts: 140, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBKM-ABa-eL9higO5LgSjEICDFGZVFxDB3eGL4XDGC4AqDWaFtsvDeYjnMtvKYoltwChOR_H-V42wxnaWdIFmdYhSwK1KaXv_CvtXwlFl0ZNN4miP796KaY-nBu-SHL9q4sbSWgzIX5z9bVFjP55ibkiIPBvoklBJ9aKN0SgBZ0C9xdc2nWXVYopwJOT-BrC16xf1hYvJj6OgFtFd8l1IT545CJ1YMhzYQD_CdSVZ9YRIcpG_B2rTeUSbqm', icon: 'restaurant', desc: 'ร้านอาหารและเลานจ์บนยอดเขาชมวิวอ่าวเฉวงแบบ 360 องศา', descEn: 'Hilltop dining lounge with sweeping 360-degree views across Chaweng Bay.', intro: 'คาเฟ่และร้านอาหารวิวหลักล้านบนเนินเขาเฉวงน้อย นั่งบีนแบ็กชมวิวทะเล เวลาแนะนำ: 16:30 – 19:30 น.', introEn: 'Elevated wooden deck and colorful beanbags high above Chaweng Noi. Best time: 16:30 – 19:30.', coords: '7.1 km • 9.4961° N, 100.0522° E', mapUrl: 'https://maps.google.com/?q=The+Jungle+Club+Koh+Samui' },
+      { id: 'fishermans_village', name: "Fisherman's Village • บ่อผุด", nameEn: "Fisherman's Village • Bophut", short: "Fisherman's Village", shortEn: "Fisherman's", cat: 'club', pts: 120, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA4SmTTifq9wcYu-W3X7OzO2bpkpp64aYeWcD4kMmRqI7ZqDUKje9G657W9JueSmE5lCmILHnVIVKVPJdW1ElhERhZpX37_fEgW33At6vzwwSjw_70ZEQbhg27XbKXCe_WHIrt96I1te1dHVwIqze-RKvgIFbMMFjRWb5T-KmHeJ6G3tWw1_8VYSki0xCmemOa8UnpDBHVOpXli5T9tpepzzgjuD9WRRRBH42EzDnR0Wc_ENRLpy0t4z10ZjELiod5Y', icon: 'storefront', desc: 'ถนนคนเดินริมทะเลสุดคลาสสิก เต็มไปด้วยร้านอาหารและบาร์บรรยากาศดี', descEn: 'Charming historic seaside walking street lined with boutiques and cafés.', intro: 'ย่านเดินเล่นริมหาดบ่อผุดที่มีทั้งร้านอาหารหรู คาเฟ่ และตลาดนัดกลางคืน เวลาแนะนำ: 17:30 – 22:00 น.', introEn: 'Evening beachfront promenade with lantern-lit dining and night market stalls. Best time: 17:30 – 22:00.', coords: '2.5 km • 9.5596° N, 100.0321° E', mapUrl: 'https://maps.google.com/?q=Fishermans+Village+Bophut+Koh+Samui' },
+      { id: 'lamai_beach', name: 'หาดละไม • Lamai Beach', nameEn: 'Lamai Beach', short: 'หาดละไม', shortEn: 'Lamai', cat: 'nature', pts: 110, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAfHIOIHBRZMp27PNmESADDjzIUDinOsvy5W1ErJZxHZxD4NEpk_TUm5Cp-FQBXiE91s6Mhs7aDygNSKsrrK6x2CZIKT89aAD0jRj9AD97J7lplzy5NBjPDBWF-BzvkPV_iQILbMak2aV3vjrHrxcRvZAahSESnG1Bbw8epEtBEDeFtTjEMO7mtY8zi0ba_x96VSEyGmRN42vPZWiyfT5DpzULmd_C6kX-D7LbX25seY-0MjBpr8PjByyI', icon: 'beach_access', desc: 'ชายหาดโค้งสวยน้ำใส เงียบสงบกว่าเฉวง เหมาะแก่การพักผ่อนและเล่นน้ำ', descEn: 'Relaxed golden-sand bay with calm deep water and palm-lined resorts.', intro: 'หาดทรายขาวสะอาดทางตะวันออกเฉียงใต้ของเกาะ มีร้านอาหารริมหาดเรียงราย เวลาแนะนำ: 15:00 – 18:00 น.', introEn: 'Laid-back southeastern shore perfect for swimming and beachfront dining. Best time: 15:00 – 18:00.', coords: '10.4 km • 9.4636° N, 100.0445° E', mapUrl: 'https://maps.google.com/?q=Lamai+Beach+Koh+Samui' },
+      { id: 'secret_garden', name: 'Secret Buddha Garden • เขาป้อม', nameEn: 'Secret Buddha Garden', short: 'Secret Garden', shortEn: 'Secret Garden', cat: 'temple', pts: 140, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAVHjfTqPNDbrRFWJD9nMJRsvSsaVLOicZG1hACDEjZVDotOu0kfpMQD_vp9sD1hn7V2fLjG9VTQB9IsiZ7ZKzgKvOmhUe7_mJPz9FAQrWvZxyugLXV5sv_ZSSJecamQ3B_ZWaND-Rvgr908DfUt8GGboE1HQklUVdcw8nXWVEahxTwCikD1EhGiHEcjOvY0qS70FcH-038dhJXZ0xJJDlxKEPmlCJkoH3QlrwEISfxHWXNawmnhSPZ34kIIrg', icon: 'park', desc: 'สวนประติมากรรมพระพุทธรูปกลางป่าลึกและลำธารบนยอดเขา', descEn: 'Mystical hilltop sculpture garden hidden inside lush mountain rainforest.', intro: 'สวนลับบนยอดเขาป้อมที่เต็มไปด้วยรูปปั้นโบราณท่ามกลางธรรมชาติร่มรื่น เวลาแนะนำ: 09:00 – 15:00 น.', introEn: 'Ancient stone statues and cool mountain streams atop Khao Pom peak. Best time: 09:00 – 15:00.', coords: '14.8 km • 9.4912° N, 99.9974° E', mapUrl: 'https://maps.google.com/?q=Secret+Buddha+Garden+Koh+Samui' },
+      { id: 'wat_khunaram', name: 'วัดคุณาราม • Wat Khunaram', nameEn: 'Wat Khunaram Temple', short: 'วัดคุณาราม', shortEn: 'Wat Khunaram', cat: 'temple', pts: 120, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAtS8qeeTp7EYekKfRKSaTXkJZAzawpMHJ20LvqnWOhls560MrH_pIgeOd_fTlBgl9lR7RjTWhDOBVfKIHTyyHCmW6rn8O5xqIqr5dTZOWqwugUV2F_uPp6AQxRnzUHB0sCBVN1052RAlaY8krcrgt9NiKhjCZ7I1sGC5uNIPkH-B4nIxHOsGGHG6vGC5SHIjkCn7qiVrm3Q95CdvpGbLZ5lRq4eTUmUCmLdcKjQo_Az8J5xGOlG8tDCuna', icon: 'temple_buddhist', desc: 'วัดดังคู่สมุยที่ประดิษฐานสรีระสังขารที่ไม่เน่าเปื่อยของหลวงพ่อแดง', descEn: 'Revered southern temple known for the preserved monk Luang Pho Daeng.', intro: 'วัดศักดิ์สิทธิ์ทางตอนใต้ของเกาะสมุย เป็นที่เคารพศรัทธาของชาวเกาะและนักท่องเที่ยว เวลาแนะนำ: 08:30 – 16:30 น.', introEn: 'Cultural heritage site in southern Samui with ornate golden shrines. Best time: 08:30 – 16:30.', coords: '15.9 km • 9.4494° N, 99.9912° E', mapUrl: 'https://maps.google.com/?q=Wat+Khunaram+Koh+Samui' },
+      { id: 'lad_koh', name: 'จุดชมวิวลาดเกาะ • Lad Koh', nameEn: 'Lad Koh Viewpoint', short: 'จุดชมวิวลาดเกาะ', shortEn: 'Lad Koh', cat: 'temple', pts: 100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDJctZuLGJthu5UefyEu0DiJ2n7FwB3307CFW6tKveB9GhYwXGTDgPxQ6ivm0QN6007VWxvwQfg9r0XvVTXqMLbIn25m9WsBx3KtOe9XN7xDbJxb3mhSnNxIlfbCzom6lcumzfEi4r6t9Ko-ynMU1rF6bxGMrpfUh9qK1vSpLeDFqTjv86rLxkwrUyhuoKJQNSO3V9H_LZ2TcRmeG2Mamwh9bxGn8zSs7HlZkRBBEpHwot4U1s9vA', icon: 'landscape', desc: 'จุดชมวิวริมผาเหนืออ่าวเฉวง มองเห็นท้องทะเลสีฟ้าครามสุดสายตา', descEn: 'Cliffside pavilion overlooking the entire sweep of Chaweng Bay.', intro: 'ศาลาชมวิวริมถนนสายหลักระหว่างเฉวงกับละไม เหมาะแก่การแวะถ่ายรูปและชมพระอาทิตย์ขึ้น เวลาแนะนำ: 06:00 – 09:00 น.', introEn: 'Scenic coastal overlook along the ring road, famous for sunrise photos. Best time: 06:00 – 09:00.', coords: '7.4 km • 9.4926° N, 100.0641° E', mapUrl: 'https://maps.google.com/?q=Lad+Koh+Viewpoint+Koh+Samui' },
+      { id: 'bophut_beach', name: 'หาดบ่อผุด • Bophut Beach', nameEn: 'Bophut Beach', short: 'หาดบ่อผุด', shortEn: 'Bophut', cat: 'nature', pts: 110, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC3qPK0t4GznKJ20D6pbxJFwVkq2GHLEBcZOHyGA_-yX_k6We1NSLrabPXaZzClk9TW5-7gnbiFqlv6KOXBUqYgq6aiqXpR1XLJ8artYmiWPHtAZNMq8USScq3ITJKSVOf3w_Su6BatLZUcBZch0-_QXS09qo3OBIeiCunU7AWJHsBfkz8dmaCoK4nTEaKNh5SVJ9CATSs7zkE-pIeTuxifJko6zIAvAJfGVJ60r0vCcMznOWfJmGiSuLYcBQ', icon: 'waves', desc: 'ชายหาดน้ำนิ่งวิวเกาะพะงัน บรรยากาศโรแมนติกยามพระอาทิตย์ตก', descEn: 'Calm northern bay looking out toward Koh Phangan with romantic sunsets.', intro: 'หาดทรายยาว 2 กิโลเมตรทางตอนเหนือของเกาะ เหมาะกับการเดินเล่นและล่องเรือ เวลาแนะนำ: 16:30 – 18:30 น.', introEn: 'Two-kilometer crescent beach ideal for boat trips and sunset walks. Best time: 16:30 – 18:30.', coords: '2.9 km • 9.5592° N, 100.0298° E', mapUrl: 'https://maps.google.com/?q=Bophut+Beach+Koh+Samui' },
+      { id: 'maenam_beach', name: 'หาดแม่น้ำ • Maenam Beach', nameEn: 'Maenam Beach', short: 'หาดแม่น้ำ', shortEn: 'Maenam', cat: 'nature', pts: 110, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBo6J_p2B-jBOkHqkI4qP2OMH5be9k4m66DovGvv3XK5IVzDrMftZusv28-aOVPD6IMIISS80WW7Jl5h9VPBz38ad-WzHeUghdWmQ4bVQ9PKVhG_usL_0E7DcoTJfybfuba54h6haZqd3dReciVunAQDqAyMOF1Lk9kTzqpKTob9NP5DQip3akra9jbrql00JTiCcd5WL_WkqDO-zrNI3KXiNppntfBdXYN_h1wCo5C6rgYW8T-IqbJymfF', icon: 'beach_access', desc: 'หาดทรายสีทองเงียบสงบ ล้อมรอบด้วยทิวต้นมะพร้าวหนาแน่น', descEn: 'Tranquil palm-fringed golden beach for peaceful morning swims.', intro: 'ชายหาดยอดนิยมสำหรับคนรักความสงบ น้ำลึกพอเหมาะสำหรับว่ายน้ำ เวลาแนะนำ: 08:00 – 11:00 น.', introEn: 'Quiet northern stretch with soft sand and views of Koh Phangan. Best time: 08:00 – 11:00.', coords: '6.8 km • 9.5724° N, 99.9921° E', mapUrl: 'https://maps.google.com/?q=Maenam+Beach+Koh+Samui' },
+      { id: 'lipa_noi', name: 'หาดลิปะน้อย • Lipa Noi', nameEn: 'Lipa Noi Beach', short: 'หาดลิปะน้อย', shortEn: 'Lipa Noi', cat: 'nature', pts: 120, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBA0QfJRz4hgX3ovJ2HElRjKbyk1uy-AYImYFCG5Yulc-a6Sg_zmCCs_5afdn74JS00B7QIAnbsopSv1VWB8RhU6Er2Y3ZiF3x-F7PJBP_PZvVAn8ZGypJIhn61_lmDdPext-vnK1_iZYs55qXlMPc5mFIcNn0y9qZ4N6PlRkNMmnFiv4mgbVkTPZiUakoVrfqJ-MfWMjU9vQhyCTWEHrfQbkFlP5J-QKpXUFOGdzt-GduXYhAkPfE', icon: 'wb_twilight', desc: 'จุดชมพระอาทิตย์ตกที่สวยที่สุดฝั่งตะวันตก หาดทรายขาวละเอียดไร้โขดหิน', descEn: 'West-coast sunset sanctuary with shallow, rock-free white sand.', intro: 'ชายหาดฝั่งตะวันตกที่น้ำตื้นและคลื่นสงบ เหมาะกับครอบครัวและการชมอาทิตย์อัสดง เวลาแนะนำ: 17:00 – 18:45 น.', introEn: 'Gentle western waters famous for glowing crimson sunsets. Best time: 17:00 – 18:45.', coords: '21.5 km • 9.4898° N, 99.9325° E', mapUrl: 'https://maps.google.com/?q=Lipa+Noi+Beach+Koh+Samui' },
+      { id: 'seen_beach_club', name: 'SEEN Beach Club • เฉวง', nameEn: 'SEEN Beach Club • Chaweng', short: 'SEEN Beach Club', shortEn: 'SEEN Club', cat: 'club', pts: 130, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBSnTOqjqyQT0dbM-a17w2wWkfz_TPsMXuVE4WbN95xriClbMxWTCmw2xG3LmBXWdEv4JGNTAppUngjGNq3MQwGqXPISDx1wY4Tnu6uZqJlIlrRI_EbIIEIPh1HzhrnvLoZONa9i5WqQ-Flq3cg6esv_qnJbBMnaA0xlRkKxv5X-7cNOvnddVOCqMJRmhtsJWkwvj5iFjEW5adBvlqi8ncbih9FkK36t6X92sZ_4KJE16yE0itzxzN6XcuOZinkYQ', icon: 'pool', desc: 'บีชคลับสไตล์เรโทรริมหาดเฉวง พร้อมสระว่ายน้ำอินฟินิตี้และดีเจสด', descEn: 'Retro-chic beach club with infinity pools, cabanas, and live DJs.', intro: 'แลนด์มาร์กปาร์ตี้ริมทะเลสุดชิคใจกลางหาดเฉวง ถ่ายรูปสวยทุกมุม เวลาแนะนำ: 14:00 – 21:00 น.', introEn: 'Stylish poolside hotspot right on Chaweng Beach with sunset sets. Best time: 14:00 – 21:00.', coords: '5.2 km • 9.5328° N, 100.0642° E', mapUrl: 'https://maps.google.com/?q=SEEN+Beach+Club+Samui' },
+      { id: 'koh_madsum', name: 'เกาะมัดสุม • เกาะหมูสมุย', nameEn: 'Koh Madsum (Pig Island)', short: 'เกาะมัดสุม', shortEn: 'Pig Island', cat: 'nature', pts: 160, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBro781nfOmUiHwDyryyjgySVNAIfpjVtbS9ziURYdF_dU-GZeNhFZP03JmvqTHt66pwpdUh0y9WluE-8H9UA6xggvtGTpcvgbiyqxgpmCT_KrIutZmsCh3YQHMmQ0LQJsGb7uRZ6bImbRlRpsC8YFDAsVefsLwZnDTwcThDzqi_TSXmYYs6FaTncxIgVuSuVKafI8dEVUzKVtVhTcUxQYGFiWVyk6EmNrqVNyRIJJzMMDiTA3P0uuRJV4', icon: 'sailing', desc: 'เกาะสวรรค์น้ำใสที่ขึ้นชื่อเรื่องน้องหมูเดินเล่นบนหาดทรายขาว', descEn: 'Turquoise-water islet famous for friendly pigs strolling the white sand.', intro: 'นั่งเรือหางยาวเพียง 15 นาทีจากท่าเรือท้องกรูด เพื่อมาถ่ายรูปกับน้องหมูและดำน้ำตื้น เวลาแนะนำ: 09:00 – 14:00 น.', introEn: '15-minute longtail boat ride from Thong Krut for beach pigs and snorkeling. Best time: 09:00 – 14:00.', coords: '26.0 km • 9.3736° N, 99.9692° E', mapUrl: 'https://maps.google.com/?q=Koh+Madsum+Samui' },
+      { id: 'ang_thong', name: 'หมู่เกาะอ่างทอง • Ang Thong', nameEn: 'Mu Ko Ang Thong Marine Park', short: 'หมู่เกาะอ่างทอง', shortEn: 'Ang Thong', cat: 'nature', pts: 180, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDcxUu56RV_0qM-tWQllZUbH7nL_MEIEaGMTGrpRg_DkNIx5Daq_eWKVs02gbK8n4-vUWSeW5R-TvLRNd9bahuYSpvYp9VXIYGqLRCLHGnTAztnehjOCJmtiGVQCPLLSn4ZuAE6kxHFmchHB2gOXTijxTaWS8jx5howD65i88IXjlCETbW62kjsQrRPQqau540N_-_L7hwEpmHRZXJee8BHO1QhpXtcjllDW1oLokohkHa3RSHx0Bl72w', icon: 'kayaking', desc: 'อุทยานแห่งชาติทางทะเล 42 เกาะ พร้อมทะเลในสีมรกตและจุดชมวิวยอดเขา', descEn: '42-island marine park featuring the emerald lagoon and dramatic peaks.', intro: 'ทริปเรือสุดอลังการชมทะเลสาบสีมรกตและพายคายัคท่ามกลางผาหินปูน เวลาแนะนำ: 08:30 – 16:00 น.', introEn: 'Full-day archipelago excursion with kayaking and panoramic island viewpoints. Best time: 08:30 – 16:00.', coords: '32.0 km • 9.6317° N, 99.6754° E', mapUrl: 'https://maps.google.com/?q=Mu+Ko+Ang+Thong+National+Park' }
+    ];
+
+    const titlesCatalog = [
+      { id: 't1', cost: 150, th: 'ผู้หลงใหลทะเลสมุย', en: 'Samui Sunset Muse' },
+      { id: 't2', cost: 350, th: 'เจ้าแห่งบีชคลับสมุย', en: 'Island Glam Icon' },
+      { id: 't3', cost: 600, th: 'นักสำรวจเกาะสมุยตัวจริง', en: 'True Samui Explorer' },
+      { id: 't4', cost: 900, th: 'ตำนานแห่งเกาะสมุย', en: 'Grand Samui Legend' }
+    ];
+
+    const i18nDict = {
+      th: {
+        gateDesc: 'สมัครสมาชิกฟรีเพื่อรับพาสปอร์ตเกาะสมุยของคุณ เริ่มต้นที่ 0 แต้ม แล้วออกเช็คอิน 20 สถานที่ดังเพื่อสะสมแต้ม ปลดล็อคฉายา และเขียนรีวิว',
+        tabRegister: 'สมัครใหม่',
+        tabLogin: 'เข้าสู่ระบบเดิม',
+        labelName: 'ชื่อ-นามสกุล / Full Name',
+        labelPhone: 'เบอร์โทรศัพท์ / Phone Number',
+        labelPassword: 'รหัสผ่าน / Password',
+        phName: 'กรอกชื่อของคุณ...',
+        phPassword: 'ตั้งรหัสผ่านของคุณ',
+        siteSub: 'เกาะสมุย • Island Guide',
+        navExplore: 'ที่เที่ยว & เช็คอิน (20)',
+        navPassport: 'พาสปอร์ต & ฉายา',
+        navReviews: 'รีวิว & ฟีดแบ็ค',
+        heroHeadline: 'สัมผัสมนต์เสน่ห์เกาะสมุย',
+        heroSub: 'เช็คอินแลนด์มาร์กสุดแกรม สะสมแต้มจาก 0 เพื่อปลดล็อคฉายา และดูแผนที่นำทางได้ครบในที่เดียว',
+        pointsLabel: 'แต้มสะสม',
+        catAll: 'ทั้งหมด (20)',
+        catTemple: 'วัด & จุดชมวิว (6)',
+        catNature: 'ชายหาด & ธรรมชาติ (10)',
+        catClub: 'บีชคลับ & คาเฟ่ (4)',
+        mapHint: 'กดดูรายละเอียดเพื่อเปิดแผนที่นำทาง',
+        stampsHeading: 'ตราประทับสถานที่เกาะสมุย (20 จุด)',
+        titlesHeading: 'ปลดล็อคฉายาบนเกาะสมุย',
+        titlesSub: 'สะสมแต้มเช็คอินและรีวิวเพื่อปลดล็อค',
+        reviewHeading: 'เขียนรีวิว & ฟีดแบ็ค',
+        phReview: 'แชร์ความประทับใจในเกาะสมุย...',
+        reviewSubmitBtn: 'ส่งรีวิว (+30 PTS)',
+        modalCoordsLabel: 'ระยะทาง & พิกัด',
+        modalNavBtn: 'นำทาง',
+        profileModalTitle: 'แก้ไขข้อมูลสมาชิก',
+        profileSaveBtn: 'บันทึกการเปลี่ยนแปลง',
+        profileSignOutBtn: 'ออกจากระบบ / สลับบัญชี'
+      },
+      en: {
+        gateDesc: 'Register free for your Koh Samui passport. Start at 0 PTS, check in at 20 iconic spots to earn points, unlock titles, and write reviews.',
+        tabRegister: 'Register',
+        tabLogin: 'Sign In',
+        labelName: 'Full Name',
+        labelPhone: 'Phone Number',
+        labelPassword: 'Password',
+        phName: 'Enter your name...',
+        phPassword: 'Create your password',
+        siteSub: 'Koh Samui • Island Guide',
+        navExplore: 'Explore & Check-In (20)',
+        navPassport: 'Passport & Titles',
+        navReviews: 'Reviews & Feedback',
+        heroHeadline: 'Experience the Allure of Koh Samui',
+        heroSub: 'Check in at glamorous landmarks, collect points from 0 to unlock titles, and open map directions in one place.',
+        pointsLabel: 'POINTS',
+        catAll: 'All (20)',
+        catTemple: 'Temples & Viewpoints (6)',
+        catNature: 'Beaches & Nature (10)',
+        catClub: 'Beach Clubs & Cafés (4)',
+        mapHint: 'Tap details to open map navigation',
+        stampsHeading: 'Koh Samui Stamps (20 Spots)',
+        titlesHeading: 'Unlockable Island Titles',
+        titlesSub: 'Earn points from check-ins & reviews to unlock',
+        reviewHeading: 'Write a Review & Feedback',
+        phReview: 'Share your Koh Samui experience...',
+        reviewSubmitBtn: 'Submit Review (+30 PTS)',
+        modalCoordsLabel: 'Distance & Coordinates',
+        modalNavBtn: 'Navigate',
+        profileModalTitle: 'Edit Member Profile',
+        profileSaveBtn: 'Save Changes',
+        profileSignOutBtn: 'Sign Out / Switch Account'
+      }
+    };
+
+    let currentLang = 'th';
+    let authMode = 'register';
+    let currentFilter = 'all';
+    let activeUser = null;
+
+    function getAccounts() {
+      try { return JSON.parse(localStorage.getItem('samui_luxe_accounts') || '{}'); } catch (e) { return {}; }
+    }
+    function saveAccounts(accounts) {
+      try { localStorage.setItem('samui_luxe_accounts', JSON.stringify(accounts)); } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('web-toast');
+      document.getElementById('web-toast-msg').textContent = msg;
+      t.classList.remove('hidden');
+      setTimeout(() => t.classList.add('hidden'), 3200);
+    }
+
+    function setAuthMode(mode) {
+      authMode = mode;
+      document.getElementById('gate-error').classList.add('hidden');
+      const nameField = document.getElementById('gate-name-field');
+      const nameInput = document.getElementById('gate-name');
+      const isTh = currentLang === 'th';
+      if (mode === 'register') {
+        document.getElementById('mode-register-btn').className = 'py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors';
+        document.getElementById('mode-login-btn').className = 'py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm transition-colors';
+        document.getElementById('auth-mode-title').textContent = isTh ? 'สมัครสมาชิกใหม่' : 'Create Your Account';
+        document.getElementById('auth-mode-sub').textContent = isTh ? 'กรอกชื่อ รหัสผ่าน และเบอร์โทรเพื่อสร้างบัญชีส่วนตัว' : 'Enter your name, phone number, and password to start';
+        document.getElementById('auth-submit-label').textContent = isTh ? 'สมัครและเริ่มสะสมแต้ม (0 PTS)' : 'Register & Start at 0 PTS';
+        nameField.classList.remove('hidden');
+        nameInput.required = true;
+      } else {
+        document.getElementById('mode-login-btn').className = 'py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors';
+        document.getElementById('mode-register-btn').className = 'py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm transition-colors';
+        document.getElementById('auth-mode-title').textContent = isTh ? 'เข้าสู่ระบบบัญชีเดิม' : 'Sign In to Account';
+        document.getElementById('auth-mode-sub').textContent = isTh ? 'ใส่เบอร์โทรศัพท์และรหัสผ่านที่เคยสมัครไว้' : 'Enter your registered phone number and password';
+        document.getElementById('auth-submit-label').textContent = isTh ? 'เข้าสู่ระบบ' : 'Sign In';
+        nameField.classList.add('hidden');
+        nameInput.required = false;
+      }
+    }
+
+    function handleAuthSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('gate-name').value.trim();
+      const phone = document.getElementById('gate-phone').value.trim();
+      const password = document.getElementById('gate-password').value.trim();
+      const errEl = document.getElementById('gate-error');
+      const accounts = getAccounts();
+      const isTh = currentLang === 'th';
+
+      if (authMode === 'register') {
+        if (!name || !phone || !password) {
+          errEl.textContent = isTh ? 'กรุณากรอกข้อมูลให้ครบทุกช่อง' : 'Please fill in all required fields.';
+          errEl.classList.remove('hidden');
+          return;
+        }
+        if (accounts[phone]) {
+          errEl.textContent = isTh ? 'เบอร์โทรนี้ถูกใช้สมัครแล้ว กรุณาเข้าสู่ระบบบัญชีเดิม' : 'This phone number is already registered. Please sign in.';
+          errEl.classList.remove('hidden');
+          return;
+        }
+        activeUser = { name, phone, password, points: 0, checkedIn: [], equippedTitle: null };
+        accounts[phone] = activeUser;
+        saveAccounts(accounts);
+      } else {
+        if (!accounts[phone] || accounts[phone].password !== password) {
+          errEl.textContent = isTh ? 'ไม่พบบัญชีนี้ หรือรหัสผ่านไม่ถูกต้อง (กรุณาสมัครสมาชิกใหม่)' : 'Account not found or incorrect password. Please register first.';
+          errEl.classList.remove('hidden');
+          return;
+        }
+        activeUser = accounts[phone];
+      }
+
+      errEl.classList.add('hidden');
+      try { localStorage.setItem('samui_luxe_current_phone', phone); } catch (err) {}
+      enterApp();
+    }
+
+    function enterApp() {
+      document.getElementById('login-gate').classList.add('hidden');
+      document.getElementById('web-app').classList.remove('hidden');
+      syncUI();
+      showToast(currentLang === 'th' ? `ยินดีต้อนรับคุณ ${activeUser.name}!` : `Welcome, ${activeUser.name}!`);
+    }
+
+    function syncUserStorage() {
+      if (!activeUser) return;
+      const accounts = getAccounts();
+      accounts[activeUser.phone] = activeUser;
+      saveAccounts(accounts);
+    }
+
+    function syncUI() {
+      const isTh = currentLang === 'th';
+      document.getElementById('header-user-name').textContent = activeUser.name;
+      document.getElementById('header-user-pts').textContent = `${activeUser.points} PTS`;
+      document.getElementById('card-user-name').textContent = activeUser.name;
+      document.getElementById('card-user-phone').textContent = activeUser.phone;
+      document.getElementById('card-user-pts').textContent = `${activeUser.points} PTS`;
+      document.getElementById('card-stamps-count').textContent = `${activeUser.checkedIn.length} / ${spotsCatalog.length} STAMPS`;
+      document.getElementById('passport-stamps-badge').textContent = `${activeUser.checkedIn.length} / ${spotsCatalog.length} STAMPS`;
+
+      const eqObj = titlesCatalog.find(t => t.id === activeUser.equippedTitle || t.th === activeUser.equippedTitle);
+      document.getElementById('card-user-title').textContent = eqObj
+        ? `✦ ${eqObj[currentLang]}`
+        : (isTh ? 'ยังไม่มีฉายา • New Explorer' : 'No Title Yet • New Explorer');
+
+      renderSpots();
+      renderStamps();
+      renderTitles();
+      renderReviewOptions();
+    }
+
+    function renderSpots() {
+      const grid = document.getElementById('spots-grid');
+      grid.innerHTML = '';
+      const isTh = currentLang === 'th';
+      spotsCatalog.filter(s => currentFilter === 'all' || s.cat === currentFilter).forEach(s => {
+        const isDone = activeUser.checkedIn.includes(s.id);
+        const titleText = isTh ? s.name : s.nameEn;
+        const descText = isTh ? s.desc : s.descEn;
+        const detailLabel = isTh ? 'รายละเอียด &amp; แผนที่' : 'Details &amp; Map';
+        const checkLabel = isDone ? (isTh ? 'เช็คอินแล้ว ✓' : 'Checked In ✓') : (isTh ? 'เช็คอิน' : 'Check In');
+        const card = document.createElement('article');
+        card.className = 'rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-md overflow-hidden flex flex-col';
+        card.innerHTML = `
+          <div class="relative h-48">
+            <img src="${s.img}" alt="${titleText}" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-sm right-gutter-sm px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-gold-shimmer font-mono text-label-sm tabular-nums">+${s.pts} PTS</span>
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface">${titleText}</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">${descText}</p>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+              <button type="button" onclick="openSpotDetail('${s.id}')" class="px-gutter-sm py-gutter-sm rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm hover:bg-light-secondary-container transition-colors">${detailLabel}</button>
+              <button type="button" ${isDone ? 'disabled' : ''} onclick="checkInSpot('${s.id}')" class="px-gutter-sm py-gutter-sm rounded-full ${isDone ? 'bg-light-secondary-container text-light-on-secondary-container cursor-default' : 'bg-light-primary text-light-on-primary hover:bg-light-primary-container'} font-label text-label-sm transition-colors">
+                ${checkLabel}
+              </button>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function renderStamps() {
+      const grid = document.getElementById('stamps-grid');
+      grid.innerHTML = '';
+      const isTh = currentLang === 'th';
+      spotsCatalog.forEach(s => {
+        const unlocked = activeUser.checkedIn.includes(s.id);
+        const div = document.createElement('div');
+        div.className = unlocked
+          ? 'rounded-xl bg-light-surface-container-lowest border border-accent/70 p-gutter-sm flex flex-col items-center justify-center text-center gap-gutter-xs shadow-sm'
+          : 'rounded-xl bg-light-surface-container-low border border-dashed border-light-outline-variant p-gutter-sm flex flex-col items-center justify-center text-center gap-gutter-xs';
+        div.innerHTML = `
+          <div class="w-10 h-10 rounded-full ${unlocked ? 'bg-light-primary' : 'bg-light-surface-container'} flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg ${unlocked ? 'text-gold-shimmer' : 'text-light-on-surface-variant'}" ${unlocked ? 'style="font-variation-settings: \'FILL\' 1;"' : ''} aria-hidden="true">${unlocked ? s.icon : 'lock'}</span>
+          </div>
+          <span class="font-label text-label-sm ${unlocked ? 'text-light-on-surface' : 'text-light-on-surface-variant'} leading-tight">${isTh ? s.short : s.shortEn}</span>
+          <span class="font-mono text-label-sm ${unlocked ? 'text-light-secondary' : 'text-light-on-surface-variant'} tabular-nums">+${s.pts}</span>
+        `;
+        grid.appendChild(div);
+      });
+    }
+
+    function renderTitles() {
+      const grid = document.getElementById('titles-grid');
+      grid.innerHTML = '';
+      const isTh = currentLang === 'th';
+      titlesCatalog.forEach(t => {
+        const unlocked = activeUser.points >= t.cost;
+        const equipped = activeUser.equippedTitle === t.id || activeUser.equippedTitle === t.th;
+        const card = document.createElement('article');
+        card.className = `rounded-xl bg-light-surface-container-lowest border ${equipped ? 'border-accent' : 'border-light-outline-variant/60'} p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md`;
+        let btnHtml = '';
+        if (!unlocked) {
+          const needTxt = isTh ? `ต้องมี ${t.cost} PTS (ขาด ${t.cost - activeUser.points})` : `Need ${t.cost} PTS (${t.cost - activeUser.points} left)`;
+          btnHtml = `<button type="button" disabled class="w-full py-gutter-sm rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm cursor-not-allowed">${needTxt}</button>`;
+        } else if (equipped) {
+          btnHtml = `<button type="button" class="w-full py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">${isTh ? 'กำลังใช้งาน ✓' : 'Equipped ✓'}</button>`;
+        } else {
+          btnHtml = `<button type="button" onclick="equipTitle('${t.id}')" class="w-full py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container">${isTh ? 'สวมใส่ฉายา' : 'Equip Title'}</button>`;
+        }
+        card.innerHTML = `
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm ${unlocked ? 'text-light-secondary' : 'text-light-on-surface-variant'} tabular-nums">${t.cost} PTS</span>
+            <h3 class="font-title text-title-lg text-light-on-surface">${t[currentLang]}</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">${isTh ? t.en : t.th}</p>
+          </div>
+          ${btnHtml}
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function renderReviewOptions() {
+      const sel = document.getElementById('web-review-spot');
+      const prevIdx = sel.selectedIndex >= 0 ? sel.selectedIndex : 0;
+      sel.innerHTML = '';
+      const isTh = currentLang === 'th';
+      spotsCatalog.forEach(s => {
+        const opt = document.createElement('option');
+        opt.value = isTh ? s.name : s.nameEn;
+        opt.textContent = isTh ? s.name : s.nameEn;
+        sel.appendChild(opt);
+      });
+      sel.selectedIndex = prevIdx;
+      renderReviewsFeed();
+    }
+
+    function renderReviewsFeed() {
+      let reviews = [];
+      try { reviews = JSON.parse(localStorage.getItem('samui_luxe_reviews') || '[]'); } catch (e) {}
+      const list = document.getElementById('web-reviews-list');
+      list.innerHTML = '';
+      if (reviews.length === 0) {
+        const emptyMsg = currentLang === 'th'
+          ? 'ยังไม่มีรีวิวในขณะนี้ เป็นคนแรกที่รีวิวสถานที่ท่องเที่ยวเกาะสมุยเพื่อรับ +30 PTS!'
+          : 'No reviews yet. Be the first to review a Koh Samui spot for +30 PTS!';
+        list.innerHTML = `<div class="md:col-span-2 rounded-xl bg-light-surface-container-low border border-dashed border-light-outline-variant p-gutter-xl text-center font-body text-body-md text-light-on-surface-variant">${emptyMsg}</div>`;
+        return;
+      }
+      reviews.forEach(r => {
+        const stars = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
+        const card = document.createElement('article');
+        card.className = 'rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-gutter-md flex flex-col gap-gutter-xs';
+        card.innerHTML = `<div class="flex items-center justify-between"><span class="font-title text-title-md text-light-on-surface"></span><span class="font-mono text-label-sm text-light-secondary">${stars} ${r.rating}.0</span></div><span class="font-label text-label-sm text-light-primary"></span><p class="font-body text-body-md text-light-on-surface-variant"></p>`;
+        card.querySelector('.font-title').textContent = r.author;
+        card.querySelector('.text-light-primary').textContent = r.spot;
+        card.querySelector('p').textContent = r.text;
+        list.appendChild(card);
+      });
+    }
+
+    function filterSpots(cat, btn) {
+      currentFilter = cat;
+      document.querySelectorAll('.spot-filter').forEach(b => {
+        b.className = 'spot-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm';
+      });
+      btn.className = 'spot-filter px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm';
+      renderSpots();
+    }
+
+    function checkInSpot(id) {
+      if (activeUser.checkedIn.includes(id)) return;
+      const spot = spotsCatalog.find(s => s.id === id);
+      activeUser.checkedIn.push(id);
+      activeUser.points += spot.pts;
+      syncUserStorage();
+      syncUI();
+      showToast(currentLang === 'th' ? `เช็คอิน ${spot.short} สำเร็จ! +${spot.pts} PTS` : `Checked in at ${spot.shortEn}! +${spot.pts} PTS`);
+    }
+
+    function equipTitle(titleId) {
+      const t = titlesCatalog.find(x => x.id === titleId || x.th === titleId);
+      activeUser.equippedTitle = t ? t.id : titleId;
+      syncUserStorage();
+      syncUI();
+      const label = t ? t[currentLang] : titleId;
+      showToast(currentLang === 'th' ? `สวมใส่ฉายา "${label}" เรียบร้อย!` : `Equipped title "${label}"!`);
+    }
+
+    function postWebReview(e) {
+      e.preventDefault();
+      const spot = document.getElementById('web-review-spot').value;
+      const rating = Number(document.getElementById('web-review-rating').value);
+      const text = document.getElementById('web-review-text').value.trim();
+      if (!text) return;
+      let reviews = [];
+      try { reviews = JSON.parse(localStorage.getItem('samui_luxe_reviews') || '[]'); } catch (e) {}
+      reviews.unshift({ author: activeUser.name, spot, rating, text });
+      try { localStorage.setItem('samui_luxe_reviews', JSON.stringify(reviews)); } catch (e) {}
+      document.getElementById('web-review-text').value = '';
+      activeUser.points += 30;
+      syncUserStorage();
+      syncUI();
+      showToast(currentLang === 'th' ? 'ส่งรีวิวสำเร็จ! รับโบนัส +30 PTS' : 'Review posted! Earned +30 PTS');
+    }
+
+    function switchTab(tab, btn) {
+      ['explore', 'passport', 'reviews'].forEach(t => document.getElementById('tab-' + t).classList.add('hidden'));
+      document.getElementById('tab-' + tab).classList.remove('hidden');
+      document.querySelectorAll('.nav-tab').forEach(b => {
+        b.className = 'nav-tab shrink-0 px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-variant font-label text-label-lg transition-colors duration-state-change';
+      });
+      btn.className = 'nav-tab shrink-0 px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change';
+    }
+
+    function openSpotDetail(id) {
+      const s = spotsCatalog.find(x => x.id === id);
+      const isTh = currentLang === 'th';
+      document.getElementById('modal-spot-title').textContent = isTh ? s.name : s.nameEn;
+      document.getElementById('modal-spot-intro').textContent = isTh ? s.intro : s.introEn;
+      document.getElementById('modal-spot-coords').textContent = s.coords;
+      document.getElementById('modal-spot-map').href = s.mapUrl;
+      document.getElementById('spot-modal').classList.remove('hidden');
+    }
+
+    function closeSpotDetail() {
+      document.getElementById('spot-modal').classList.add('hidden');
+    }
+
+    function openProfileModal() {
+      document.getElementById('edit-web-name').value = activeUser.name;
+      document.getElementById('edit-web-pw').value = activeUser.password;
+      document.getElementById('edit-web-phone').value = activeUser.phone;
+      document.getElementById('profile-modal').classList.remove('hidden');
+    }
+
+    function closeProfileModal() {
+      document.getElementById('profile-modal').classList.add('hidden');
+    }
+
+    function saveWebProfile(e) {
+      e.preventDefault();
+      const oldPhone = activeUser.phone;
+      const newName = document.getElementById('edit-web-name').value.trim();
+      const newPw = document.getElementById('edit-web-pw').value.trim();
+      const newPhone = document.getElementById('edit-web-phone').value.trim();
+      if (!newName || !newPw || !newPhone) return;
+
+      const accounts = getAccounts();
+      if (oldPhone !== newPhone) delete accounts[oldPhone];
+      activeUser.name = newName;
+      activeUser.password = newPw;
+      activeUser.phone = newPhone;
+      accounts[newPhone] = activeUser;
+      saveAccounts(accounts);
+      try { localStorage.setItem('samui_luxe_current_phone', newPhone); } catch (err) {}
+      closeProfileModal();
+      syncUI();
+      showToast(currentLang === 'th' ? 'อัปเดตข้อมูลสมาชิกเรียบร้อย!' : 'Member profile updated!');
+    }
+
+    function signOutUser() {
+      activeUser = null;
+      try { localStorage.removeItem('samui_luxe_current_phone'); } catch (err) {}
+      closeProfileModal();
+      document.getElementById('gate-name').value = '';
+      document.getElementById('gate-phone').value = '';
+      document.getElementById('gate-password').value = '';
+      document.getElementById('web-app').classList.add('hidden');
+      document.getElementById('login-gate').classList.remove('hidden');
+      setAuthMode('register');
+    }
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-th-btn').forEach(b => {
+        b.className = lang === 'th' ? 'lang-th-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm' : 'lang-th-btn px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm';
+      });
+      document.querySelectorAll('.lang-en-btn').forEach(b => {
+        b.className = lang === 'en' ? 'lang-en-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm' : 'lang-en-btn px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm';
+      });
+      const dict = i18nDict[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key]) el.placeholder = dict[key];
+      });
+      setAuthMode(authMode);
+      if (activeUser) syncUI();
+    }
+  </script>
+
+
+</body></html>
